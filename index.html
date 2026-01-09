@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="calculator-container">
+        <div class="calculator">
+            <div class="display-container">
+                <div class="previous-operation"></div>
+                <input type="text" class="display" readonly>
+            </div>
+            
+            <div class="buttons">
+                <button class="btn clear" data-action="clear">C</button>
+                <button class="btn backspace" data-action="backspace"><i class="fas fa-backspace"></i></button>
+                <button class="btn operator" data-operator="÷">÷</button>
+                <button class="btn operator" data-operator="×">×</button>
+                
+                <button class="btn number" data-number="7">7</button>
+                <button class="btn number" data-number="8">8</button>
+                <button class="btn number" data-number="9">9</button>
+                <button class="btn operator" data-operator="-">-</button>
+                
+                <button class="btn number" data-number="4">4</button>
+                <button class="btn number" data-number="5">5</button>
+                <button class="btn number" data-number="6">6</button>
+                <button class="btn operator" data-operator="+">+</button>
+                
+                <button class="btn number" data-number="1">1</button>
+                <button class="btn number" data-number="2">2</button>
+                <button class="btn number" data-number="3">3</button>
+                <button class="btn equals" rowspan="2" data-action="equals">=</button>
+                
+                <button class="btn number zero" data-number="0">0</button>
+                <button class="btn decimal" data-number=".">.</button>
+            </div>
+            
+            <div class="keyboard-hint">
+                <i class="fas fa-keyboard"></i> Keyboard support enabled
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
